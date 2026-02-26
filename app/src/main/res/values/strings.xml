@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Data Visualization App</string>
+    <string name="chart_title">Interactive Data Visualization</string>
+    <string name="load_chart">Load Chart</string>
+</resources>

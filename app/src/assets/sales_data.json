@@ -1,0 +1,14 @@
+[
+  {"month": "January", "sales": 15000, "expenses": 8000},
+  {"month": "February", "sales": 22000, "expenses": 9500},
+  {"month": "March", "sales": 18000, "expenses": 8500},
+  {"month": "April", "sales": 25000, "expenses": 11000},
+  {"month": "May", "sales": 30000, "expenses": 12000},
+  {"month": "June", "sales": 28000, "expenses": 11500},
+  {"month": "July", "sales": 32000, "expenses": 13000},
+  {"month": "August", "sales": 29000, "expenses": 12500},
+  {"month": "September", "sales": 26000, "expenses": 11500},
+  {"month": "October", "sales": 31000, "expenses": 12800},
+  {"month": "November", "sales": 35000, "expenses": 14000},
+  {"month": "December", "sales": 40000, "expenses": 15000}
+]
